@@ -1,0 +1,8 @@
+suites:
+  smoke:
+    markers: ["smoke"]
+  regression:
+    markers: ["regression"]
+policies:
+  coverage_min_overall: 0.70
+  coverage_min_critical_paths: 0.70
